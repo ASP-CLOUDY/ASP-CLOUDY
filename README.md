@@ -176,7 +176,7 @@ available   : true
 | Role | Company | Period | Key Focus |
 |---|---|---|---|
 | 🖥️ **DevOps Engineer Intern** | Hisan Labs Pvt Limited | Feb 2026 – Current | AWS · Linux · Docker · Kubernetes · Terraform · CI/CD |
-| 📦 **Junior Accountant** | Server Manager | Jan 2022 – Nov 2026 | Operations · Management · Technical |
+| 📦 **Server Manager/VCO** | AK Human Resource Management | Jan 2022 – Nov 2026 | Operations · Management · Technical |
 | 📈 **Trader & Investment Advisor** *(Part-Time)* | Self-Employed | 2022 – Mar 2026 | Portfolios · Risk Assessment · Market Research |
 
 ---
